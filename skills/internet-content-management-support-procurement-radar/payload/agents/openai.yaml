@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "互联网内容管理支撑招投标商机雷达"
+display_name_en: "Internet Content Management Support Opportunity Radar"
+short_description: "发现互联网内容管理支撑招采线索并核验服务范围与授权边界"
+description: "查询互联网内容管理支撑招采公告，区分巡查监测、审核辅助、风险研判、人工复核、工单流转、报告服务、平台建设和运营维护；默认全国近30天第1页、每页10条，分析默认近6个月且最多5页样本。"
+default_prompt: "使用 $internet-content-management-support-procurement-radar 查找互联网内容管理支撑招采线索，按公告核验管理对象、审核任务、工单流程和授权边界。"
+examples_zh:
+  - "查全国近30天互联网内容管理支撑采购公告，先看第1页。"
+  - "查广东互联网内容巡查、审核辅助和风险工单服务项目，区分平台工具、人工服务与运维支撑。"
+  - "分析近6个月互联网内容管理支撑采购公告的地区分布，说明样本范围和限制。"
+examples_en:
+  - "Find nationwide internet content management support procurement notices from the past 30 days, starting with page one."
+  - "Find content monitoring, review assistance and risk case workflow projects in Guangdong, separating platforms, analyst services and operations."
+  - "Analyze the regional distribution of internet content management support notices over six months, stating sample limits."
+interface:
+  display_name: "互联网内容管理支撑招投标商机雷达"
+  short_description: "发现互联网内容管理支撑招采线索并核验服务范围与授权边界"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $internet-content-management-support-procurement-radar 查找互联网内容管理支撑招采线索。"
